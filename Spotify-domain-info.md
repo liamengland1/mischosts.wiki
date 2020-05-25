@@ -3,6 +3,9 @@
 video-akp-cdn-spotify-com.akamaized.net
 audio4-ak-spotify-com.akamaized.net
 audio-ak-spotify-com.akamaized.net
+audio4-fa.scdn.co
+i.scdn.co
+video-fa.scdn.co
 ```
 
 ## Other ##
