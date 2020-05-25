@@ -18,6 +18,11 @@ newjams-images.scdn.co
 lineup-images.scdn.co
 ```
 
+### Web player ###
+```
+open.scdn.co
+```
+
 ## Other ##
 ```
 ap.spotify.com
