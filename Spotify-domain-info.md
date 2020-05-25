@@ -21,15 +21,19 @@ lineup-images.scdn.co
 ### Web player ###
 ```
 open.scdn.co
+open.spotify.com
 ```
 
+## APIs ##
+```
+api.spotify.com
+spclient.wg.spotify.com
+```
 ## Other ##
 ```
 ap.spotify.com
-spclient.wg.spotify.com
 apresolve.spotify.com
 guc-spclient.spotify.com
 guc-dealer.spotify.com
 dealer.spotify.com
-open.spotify.com
 ```
