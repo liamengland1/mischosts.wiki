@@ -19,6 +19,7 @@ newjams-images.scdn.co
 lineup-images.scdn.co
 mosaic.scdn.co
 thisis-images.scdn.co
+seeded-session-images.scdn.co
 ```
 
 ### Web player ###
