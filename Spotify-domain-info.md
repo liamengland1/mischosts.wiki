@@ -6,9 +6,12 @@ video-fa.scdn.co
 ```
 ### Song audio ###
 ```
+audio-ak.spotify.com.eip.akadns.net
 audio-ak-spotify-com.akamaized.net
 audio-akp-spotify-com.akamaized.net
+audio-akp-quic-spotify-com.akamaized.net
 audio4-ak-spotify-com.akamaized.net
+audio4-akp-spotify-com.akamaized.net
 audio-fa.scdn.co
 audio4-fa.scdn.co
 audio-sp-atl-13.spotifycdn.net
