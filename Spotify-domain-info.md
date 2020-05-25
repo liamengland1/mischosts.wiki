@@ -16,6 +16,7 @@ i.scdn.co
 daily-mix.scdn.co
 newjams-images.scdn.co
 lineup-images.scdn.co
+mosaic.scdn.co
 ```
 
 ### Web player ###
