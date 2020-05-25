@@ -4,7 +4,7 @@
 video-akp-cdn-spotify-com.akamaized.net
 video-fa.scdn.co
 ```
-### Audio ###
+### Song audio ###
 ```
 audio-ak-spotify-com.akamaized.net
 audio-akp-spotify-com.akamaized.net
@@ -12,6 +12,10 @@ audio4-ak-spotify-com.akamaized.net
 audio-fa.scdn.co
 audio4-fa.scdn.co
 audio-sp-atl-13.spotifycdn.net
+```
+### Audio preview ###
+```
+p.scdn.co
 ```
 ### Images ###
 ```
