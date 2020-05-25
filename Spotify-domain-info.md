@@ -20,6 +20,10 @@ audio-sp-atl-13.spotifycdn.net
 ```
 p.scdn.co
 ```
+### Windows app updates ###
+```
+upgrade.scdn.co
+```
 ### Images ###
 ```
 i.scdn.co
