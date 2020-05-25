@@ -42,4 +42,5 @@ apresolve.spotify.com
 guc-spclient.spotify.com
 guc-dealer.spotify.com
 dealer.spotify.com
+seektables.scdn.co
 ```
