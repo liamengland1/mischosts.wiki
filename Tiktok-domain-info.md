@@ -1,6 +1,6 @@
 
 ## CDNs ##
-###  General multipurpose - website/images/audios ###
+###  General multipurpose - website/images/videos/audios ###
 
 ```
 mpak-suse1.muscdn.com.akamaized.net
