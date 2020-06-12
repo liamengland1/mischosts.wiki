@@ -86,7 +86,6 @@ api16-normal-c-useast2a.musical.ly.edgekey.net
 api2-16-h2.musical.ly.edgekey.net
 api2-16-h2-eagle-useast2a.musical.ly.edgekey.net
 api2-16-h2-useast2a.musical.ly.edgekey.net
-bytedance.map.fastly.net
 api16-core-c-useast1a.musical.ly
 api16-core-c-useast2a.musical.ly
 api16-normal-c-useast1a.musical.ly
@@ -101,6 +100,19 @@ api2-16-h2-useast2a.musical.ly
 api2-19-h2.musical.ly
 api2-19-h2-eagle-useast2a.musical.ly
 api2-19-h2-useast2a.musical.ly
+api-va.tiktokv.com
+api16-core-c-useast1a.tiktokv.com
+api16-core-c-useast2a.tiktokv.com
+api16-core-va.tiktokv.com
+api16-normal-c-useast1a.tiktokv.com
+api16-normal-c-useast2a.tiktokv.com
+api16-va.tiktokv.com
+api19-core-c-useast1a.tiktokv.com
+api19-core-c-useast2a.tiktokv.com
+api19-core-va.tiktokv.com
+api19-normal-c-useast1a.tiktokv.com
+api19-normal-c-useast2a.tiktokv.com
+api19-va.tiktokv.com
 ```
 ### Live streams ###
 ```
@@ -110,7 +122,14 @@ webcast-useast1a.musical.ly
 webcast-useast2a.musical.ly
 ```
 
+### Other API - Some sort of domain list ###
+```
+dm16.musical.ly
+dm16-useast1a.tiktokv.com
+```
 ### Links in user bio ###
 ```
 va-link.byteoversea.com
 ```
+
+
