@@ -30,14 +30,16 @@ upgrade.scdn.co
 ```
 ### Images ###
 ```
-i.scdn.co
 daily-mix.scdn.co
-newjams-images.scdn.co
+i.scdn.co
 lineup-images.scdn.co
 mosaic.scdn.co
-thisis-images.scdn.co
+newjams-images.scdn.co
+o.scdn.co
+profile-images.scdn.co
 seeded-session-images.scdn.co
 t.scdn.co
+thisis-images.scdn.co
 ```
 
 ### Web player ###
