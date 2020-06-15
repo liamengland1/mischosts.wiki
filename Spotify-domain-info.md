@@ -33,6 +33,7 @@ lineup-images.scdn.co
 mosaic.scdn.co
 thisis-images.scdn.co
 seeded-session-images.scdn.co
+t.scdn.co
 ```
 
 ### Web player ###
