@@ -16,6 +16,10 @@ audio-fa.scdn.co
 audio4-fa.scdn.co
 audio-sp-atl-13.spotifycdn.net
 ```
+### Ad audio (old) ###
+```
+adstudio-assets.scdn.co	
+```
 ### Audio preview ###
 ```
 p.scdn.co
