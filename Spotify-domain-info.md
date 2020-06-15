@@ -45,6 +45,7 @@ open.spotify.com
 ## APIs ##
 ```
 api.spotify.com
+api-partner.spotify.com
 spclient.wg.spotify.com
 ```
 ## Other ##
