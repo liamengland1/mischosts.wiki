@@ -33,6 +33,7 @@ upgrade.scdn.co
 daily-mix.scdn.co
 i.scdn.co
 lineup-images.scdn.co
+merch-img.scdn.co
 mosaic.scdn.co
 newjams-images.scdn.co
 o.scdn.co
