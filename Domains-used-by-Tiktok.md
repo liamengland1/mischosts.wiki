@@ -1,20 +1,36 @@
 ### Known tiktok/bytedance domains ###
 
 ```
+p16hypstarcdn-a.akamaihd.net
 mpak-suse1.akamaized.net
 p16-sg-default.akamaized.net
 p16-tiktokcdn-com.akamaized.net
 p16-va-default.akamaized.net
+s16-hypstarcdn-com.akamaized.net
 bytecdn.cn
+bytedance.com
+bytedance.net
+bytedns.net
+byteimg.com
 byteoversea.com
+byteoversea.net
 bytetcdn.com
+hypstarcdn.com
 ibytedtos.com
 ibyteimg.com
 ipstatp.com
+isnssdk.com
 muscdn.com
+musemuse.cn
 musical.ly
+tiktokcdn.liveplay.myqcloud.com
+all.huodonghylivecdn.sched.ovscdns.net
+all.hylivecdn.sched.ovscdns.net
 pstatp.com
+sgsnssdk.com
+snssdk.com
 tiktok.com
 tiktokcdn.com
+toutiao.com
 worldfcdn.com
 ```
