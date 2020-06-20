@@ -1,4 +1,5 @@
-## Known tiktok domains ##
+### Known tiktok/bytedance domains ###
+
 ```
 mpak-suse1.akamaized.net
 p16-sg-default.akamaized.net
