@@ -131,3 +131,23 @@ dm16-useast1a.tiktokv.com
 ```
 va-link.byteoversea.com
 ```
+
+### iOS associated domain files ([Read about this](https://developer.apple.com/documentation/safariservices/supporting_associated_domains))
+```
+https://m.tiktok.com/.well-known/apple-app-site-association
+https://musically-alternate.app.link/.well-known/apple-app-site-association
+https://musically.app.link/.well-known/apple-app-site-association
+https://snssdk1180.onelink.me/.well-known/apple-app-site-association
+https://snssdk1233.onelink.me/.well-known/apple-app-site-association
+https://t.tiktok.com/.well-known/apple-app-site-association
+https://v.douyin.com/.well-known/apple-app-site-association
+https://v16.musical.ly/.well-known/apple-app-site-association
+https://vm.tiktok.com/.well-known/apple-app-site-association
+https://vm.xzcs3zlph.com/.well-known/apple-app-site-association
+https://vt.tiktok.com/.well-known/apple-app-site-association
+https://www.amemv.com/.well-known/apple-app-site-association
+https://www.douyin.com/.well-known/apple-app-site-association
+https://www.iesdouyin.com/.well-known/apple-app-site-association
+https://www.tiktok.com/.well-known/apple-app-site-association
+```
+
