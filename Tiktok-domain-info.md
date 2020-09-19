@@ -151,3 +151,25 @@ https://www.iesdouyin.com/.well-known/apple-app-site-association
 https://www.tiktok.com/.well-known/apple-app-site-association
 ```
 
+
+### do not block - tiktok ###
+
+#### needed for signup captcha flow ####
+```
+d10br2bir1hdgs.cloudfront.net
+verification-va.musical.ly.edgesuite.net
+s0.ipstatp.com
+verification-va.musical.ly
+```
+
+#### used for direct messages ####
+```
+imapi-mu.isnssdk.com
+imapi-sg.isnssdk.com
+```
+
+#### needed for links in bio ####
+```
+tiktok-lb-maliva.byteoversea.net
+va-link.byteoversea.com
+```
